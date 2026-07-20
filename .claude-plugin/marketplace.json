@@ -1,0 +1,17 @@
+{
+  "name": "2vs0-statusline-kr",
+  "description": "2vs0 statusline-kr — Claude Code statusline with quota bars, running-subagents row, and KRW session cost",
+  "owner": {
+    "name": "Moonlighter99",
+    "url": "https://github.com/Moonlighter99"
+  },
+  "plugins": [
+    {
+      "name": "statusline-kr",
+      "description": "Context bar, 5H/7D/Fable quota with reset countdown, running-subagents (⚒) row, session cost in KRW, effort badge. After install, wire scripts/statusline.sh into settings.json statusLine (see README).",
+      "source": "./",
+      "category": "productivity",
+      "tags": ["statusline", "quota", "subagents", "krw", "korean"]
+    }
+  ]
+}

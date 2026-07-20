@@ -1,0 +1,12 @@
+{
+  "name": "statusline-kr",
+  "description": "2vs0 statusline-kr — context bar, 5H/7D/Fable quota, running-subagents (⚒) row, session cost in KRW, effort badge. Fork of jojo-dan/claude-code-statusline. Wire scripts/statusline.sh into settings.json statusLine (see README).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Moonlighter99",
+    "url": "https://github.com/Moonlighter99"
+  },
+  "homepage": "https://github.com/Moonlighter99/2vs0-statusline-kr",
+  "keywords": ["statusline", "quota", "subagents", "krw", "korean", "hud"],
+  "license": "MIT"
+}
