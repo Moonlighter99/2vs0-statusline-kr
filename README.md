@@ -6,6 +6,12 @@ Claude Code 터미널 하단에 **컨텍스트·계정 한도·구동중 서브�
 A Claude Code statusline with Korean flavor — context bar, 5H/7D/Fable quota with reset countdown,
 **running-subagents (⚒) row**, session cost in KRW, and a reasoning-effort badge. English notes below.
 
+![2vs0 statusline-kr 실사용 화면 — ⚒ 행에 구동중 서브에이전트 2개가 표시된 모습](docs/screenshot.png)
+
+> 실사용 스크린샷. 둘째 줄 ⚒ 행이 구동중 서브에이전트(유형·모델·작업명)입니다.
+> 가운데 `오늘/누적`·`Codex` 열은 개인 대시보드 연동 예시로 이 저장소에는 포함되지 않습니다
+> (공개판은 아래 샘플처럼 Claude 단독 한도 표시).
+
 ```
 📂 my-project  fable5 ⚡xhi 200k
 ⚒ 2 Explore·opus4.8·api-server DB 마이그레이션 점검 ┊ general·sonnet5 관리자 UI 개편
