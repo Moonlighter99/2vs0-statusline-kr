@@ -1,7 +1,7 @@
 # 2vs0 statusline-kr
 
 Claude Code 터미널 하단에 **컨텍스트·계정 한도·구동중 서브에이전트·원화 비용**을 한눈에 보여주는 statusline입니다.
-레이아웃 엔진(바 렌더링·반응형 골격)은 [jojo-dan/claude-code-statusline](https://github.com/jojo-dan/claude-code-statusline)(MIT)의 것을 사용했고,
+레이아웃 엔진(바 렌더링·반응형 골격)은 [jojo-dan/claude-code-statusline](https://github.com/jojo-dan/claude-code-statusline)(MIT)을 사용했고,
 기능 행들 — **⚒ 서브에이전트 · 한도/리셋 · 원화 비용 · effort 배지** — 은 자체 설계·구현입니다.
 
 A Claude Code statusline with Korean flavor — context bar, 5H/7D/Fable quota with reset countdown,
