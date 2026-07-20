@@ -4,7 +4,7 @@
 # 2vs0 statusline-kr — context bar, 5H/7D/Fable quota, KRW session cost,
 # effort badge, and a running-subagents (⚒) row for Claude Code.
 # https://github.com/Moonlighter99/2vs0-statusline-kr
-# Fork of https://github.com/jojo-dan/claude-code-statusline (MIT)
+# Layout engine from https://github.com/jojo-dan/claude-code-statusline (MIT)
 
 # --- Read settings.json ---
 read -r FAST_MODE EFFORT_LEVEL SL_CTX SL_5H SL_7D SL_FB SL_BRANCH SL_AGENTS <<< "$(jq -r '[

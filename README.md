@@ -1,7 +1,8 @@
 # 2vs0 statusline-kr
 
 Claude Code 터미널 하단에 **컨텍스트·계정 한도·구동중 서브에이전트·원화 비용**을 한눈에 보여주는 statusline입니다.
-[jojo-dan/claude-code-statusline](https://github.com/jojo-dan/claude-code-statusline)을 기반으로 확장했습니다 (MIT).
+레이아웃 엔진(바 렌더링·반응형 골격)은 [jojo-dan/claude-code-statusline](https://github.com/jojo-dan/claude-code-statusline)(MIT)의 것을 사용했고,
+기능 행들 — **⚒ 서브에이전트 · 한도/리셋 · 원화 비용 · effort 배지** — 은 자체 설계·구현입니다.
 
 A Claude Code statusline with Korean flavor — context bar, 5H/7D/Fable quota with reset countdown,
 **running-subagents (⚒) row**, session cost in KRW, and a reasoning-effort badge. English notes below.
@@ -88,12 +89,13 @@ Claude Code를 재시작하면 적용됩니다.
 
 ## English notes
 
-Fork of jojo-dan/claude-code-statusline (MIT). Adds: running-subagents (⚒) row
-(agent type · actual model · working dir · task, works with both sync and async spawns),
-Fable weekly-limit row, session cost in KRW with daily-cached FX rate, reasoning-effort badge,
+The layout engine (bar rendering, responsive skeleton) comes from
+jojo-dan/claude-code-statusline (MIT). The feature rows are original work by Moonlighter99:
+running-subagents (⚒) row (agent type · actual model · working dir · task, sync and async spawns),
+Fable weekly-limit row, session cost in KRW with a daily-cached FX rate, reasoning-effort badge,
 and per-row toggles. Install: clone + wire `statusLine` in `~/.claude/settings.json` as above.
 
 ## Credits & License
 
-- Original: [jojo-dan/claude-code-statusline](https://github.com/jojo-dan/claude-code-statusline) (MIT)
-- Modifications: [Moonlighter99](https://github.com/Moonlighter99) — MIT. See [LICENSE](LICENSE).
+- 레이아웃 엔진 / Layout engine: [jojo-dan/claude-code-statusline](https://github.com/jojo-dan/claude-code-statusline) (MIT)
+- 기능 설계·구현 / Feature design & implementation: [Moonlighter99](https://github.com/Moonlighter99) — MIT. See [LICENSE](LICENSE).
